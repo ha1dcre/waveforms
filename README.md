@@ -28,10 +28,25 @@ On the main Tape screen, click the leftmost dark-blue encoder to switch the sele
 
 ![The selected Tape lane in Tall mode with colored clips and cut markers](images/tall-edit-lane.png)
 
+## Markers
+
+Mark places on the tape and jump between them. A marker hangs a small amber flag off the time ruler and draws a dashed line through the selected lane. Markers are saved with the tape, so they stay after a restart and are copied with the tape.
+
+| On the main Tape screen | What it does |
+| --- | --- |
+| Click the ochre encoder | Set a marker at the playhead, or remove the one under it |
+| `Shift` + click the ochre encoder | Remove all markers from this tape |
+| Click the gray encoder | Jump to the previous marker |
+| Click the orange encoder | Jump to the next marker |
+
+Jumps work while Tape is stopped or playing. During playback, Tape stops briefly, moves to the marker, and plays on. Jumps are ignored while recording, so a take is never cut short. Each tape holds up to 16 markers.
+
+![Two amber markers on the Tape ruler, the second at the playhead](images/markers.png)
+
 ## Compatibility
 
 Tape Automation v11 or newer draws its notches over the waveform in both Normal and Tall with Open Field Base 61 or newer. The compatibility fix was tested on an OP-1 Field and checked in the emulator on Base 63 with four and eight tracks.
 
-Emulator checks also covered live recording, cuts, lifts, drops, overdubs, the height shortcut, and reopening an existing clip.
+Emulator checks also covered live recording, cuts, lifts, drops, overdubs, the height shortcut, and reopening an existing clip. Markers were checked in the emulator on Base 63 with four and eight tracks: setting, removing and clearing them, jumping while stopped and while playing, and keeping them across a restart.
 
 Tape Waveforms is distributed as a compiled pack. Install Open Field separately. [Open Field project](https://github.com/LaP0573/open-field)
