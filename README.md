@@ -30,6 +30,8 @@ On the main Tape screen, click the leftmost dark-blue encoder to switch the sele
 
 ## Compatibility
 
-Earlier releases were tested on the OP-1 Field. For v3, emulator checks covered live recording, cuts, lifts, drops, overdubs, the height shortcut, and reopening an existing clip.
+Tape Automation v11 or newer draws its notches over the waveform in both Normal and Tall with Open Field Base 61 or newer. The compatibility fix was tested on an OP-1 Field and checked in the emulator on Base 63 with four and eight tracks.
+
+Emulator checks also covered live recording, cuts, lifts, drops, overdubs, the height shortcut, and reopening an existing clip.
 
 Tape Waveforms is distributed as a compiled pack. Install Open Field separately. [Open Field project](https://github.com/LaP0573/open-field)
