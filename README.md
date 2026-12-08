@@ -24,12 +24,12 @@ Use the usual `Scissors`, `Lift`, and `Drop` keys. Cuts update the seams immedia
 
 ## Taller edit lane
 
-The selected lane is 17 pixels tall in **Normal**. To get more room while editing, open **Settings → Packs → Waveforms** and set **Edit height** to **Tall**. The selected lane expands to 29 pixels and the other tracks remain visible as narrow strips.
+On the main Tape screen, click the leftmost dark-blue encoder to switch the selected lane between **Normal** (17 pixels) and **Tall** (29 pixels). The height follows the selected track. Other tracks remain visible as narrow strips. The setting is saved between restarts and is also available under **Settings → Packs → Waveforms → Edit height**.
 
 ![The selected Tape lane in Tall mode with colored clips and cut markers](images/tall-edit-lane.png)
 
 ## Compatibility
 
-Tested on the OP-1 Field. Emulator checks also covered four- and eight-track layouts, cuts, lifts, drops, overdubs, and cache recovery across restarts.
+Earlier releases were tested on the OP-1 Field. For v3, emulator checks covered live recording, cuts, lifts, drops, overdubs, the height shortcut, and reopening an existing clip.
 
 Tape Waveforms is distributed as a compiled pack. Install Open Field separately. [Open Field project](https://github.com/LaP0573/open-field)
